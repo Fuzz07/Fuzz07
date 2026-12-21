@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Dave Almocera Alagban</h1>
-<h3>Contacts: </h3>
+<h3>Contacts</h3>
   <a href="https://github.com/Fuzz07">  
     <img src="https://img.shields.io/badge/GitHub-Fuzz07-181717?style=for-the-badge&amp;logo=github" alt="GitHub: Fuzz07" />
   </a>
