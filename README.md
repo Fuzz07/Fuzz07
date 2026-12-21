@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://avatars.githubusercontent.com/u/194649657?v=4" width="20%" height="100" style="border-radius: 10px;" alt="Dave Alagban — Full-Stack Developer" />
+<img src="https://avatars.githubusercontent.com/u/194649657?v=4" width="20%" height="120" style="border-radius: 10px;" alt="Dave Alagban — Full-Stack Developer" />
 
   <a href="https://github.com/Fuzz07">
     <img src="https://img.shields.io/badge/GitHub-Fuzz07-181717?style=for-the-badge&amp;logo=github" alt="GitHub: Fuzz07" />
