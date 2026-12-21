@@ -10,6 +10,9 @@
   <a href="mailto:davealagban9tle@gmail.com">
     <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Dave" />
   </a>
+   <a href="https://facebook.com/Dave A. AL">
+    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Connect to Facebook" />
+  </a>
 </div>
 
 ## About
