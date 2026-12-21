@@ -19,7 +19,7 @@
 
 I'm a full-stack developer focused on **Laravel, PHP, and Next.js**, building practical web applications from responsive interfaces and REST APIs to authentication, database-backed workflows, and admin tools. I also work with **Java, C, C++, Apache Cordova, and mobile app development**, and use **ESP32 microcontrollers** for embedded hardware and IoT prototyping.
 
-I enjoy turning real operational needs into clear, reliable software—from student and community systems to service management, retail, and e-commerce. I'm **open to remote opportunities**.
+I enjoy turning real operational needs into clear, reliable software from student and community systems to service management, retail, and e-commerce. I'm **open to remote opportunities**.
 
 ## Tech Stack
 
