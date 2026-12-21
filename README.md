@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102A43,50:0F766E,100:38BDF8&amp;height=220&amp;section=header&amp;text=Dave%20Alagban&amp;fontSize=50&amp;fontColor=F8FAFC&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Full-Stack%20Developer%20%7C%20Laravel%20%26%20PHP%20%7C%20Mobile%20Apps&amp;descSize=17&amp;descAlignY=58" width="100%" alt="Dave Alagban — Full-Stack Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:102A43,50:0F766E,100:38BDF8&amp;height=220&amp;section=header&amp;text=Dave%20Alagban&amp;fontSize=50&amp;fontColor=F8FAFC&amp;animation=fadeIn&amp;fontAlignY=36&amp;desc=Full-Stack%20Developer%20%7C%20Laravel%20%26%20PHP%20%7C%20Next.js%20%7C%20Mobile%20Apps&amp;descSize=17&amp;descAlignY=58" width="100%" alt="Dave Alagban — Full-Stack Developer" />
 
   <a href="https://github.com/Fuzz07">
     <img src="https://img.shields.io/badge/GitHub-Fuzz07-181717?style=for-the-badge&amp;logo=github" alt="GitHub: Fuzz07" />
@@ -17,7 +17,7 @@
 
 ## About
 
-I'm a full-stack developer focused on **Laravel and PHP**, building practical web applications from responsive interfaces and REST APIs to authentication, database-backed workflows, and admin tools. I also work with **Java, C, C++, Apache Cordova, and mobile app development**, and use **ESP32 microcontrollers** for embedded hardware and IoT prototyping.
+I'm a full-stack developer focused on **Laravel, PHP, and Next.js**, building practical web applications from responsive interfaces and REST APIs to authentication, database-backed workflows, and admin tools. I also work with **Java, C, C++, Apache Cordova, and mobile app development**, and use **ESP32 microcontrollers** for embedded hardware and IoT prototyping.
 
 I enjoy turning real operational needs into clear, reliable software—from student and community systems to service management, retail, and e-commerce. I'm **open to remote opportunities**.
 
