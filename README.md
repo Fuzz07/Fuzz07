@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=blue&height=200&section=header&text=Dave%20Alagban&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Dave Alagban" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00008B&height=200&section=header&text=Dave%20Alagban&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Dave Alagban" width="100%" />
 </p>
 
 <p align="center">
@@ -84,5 +84,5 @@ I contributed to these organization repositories; I don't claim sole ownership o
 
 <!-- Footer -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ED2939&height=120&section=footer" alt="" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00008B&height=120&section=footer" alt="" width="100%" />
 </p>
