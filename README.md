@@ -62,7 +62,7 @@ I contributed to these organization repositories; I don't claim sole ownership o
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/ED2939/Fuzz07" alt="Fuzz07's GitHub contribution chart" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Fuzz07&theme=tokyo-night&bg_color=1A1B27&color=E6EDF3&line=ED2939&point=FFFFFF&area=true&hide_border=true&custom_title=Fuzz07%27s%20Contribution%20Activity" alt="Fuzz07's animated contribution activity graph" />
 </p>
 
 ### 🐍 Contributions, eaten
