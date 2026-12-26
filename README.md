@@ -1,61 +1,46 @@
-<div align="center">
-  <h1>Dave Almocera Alagban</h1>
-<h3>Contacts</h3>
-  <a href="https://github.com/Fuzz07">  
-    <img src="https://img.shields.io/badge/GitHub-Fuzz07-181717?style=for-the-badge&amp;logo=github" alt="GitHub: Fuzz07" />
-  </a>
-  <a href="https://linkedin.com/in/davealagban">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&amp;logo=linkedin" alt="Connect on LinkedIn" />
-  </a>
-  <a href="mailto:davealagban9tle@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email Dave" />
-  </a>
-   <a href="https://facebook.com/Dave A. AL">
-    <img src="https://img.shields.io/badge/facebook-Dave A. AL-EA4335?style=for-the-badge&amp;logo=facebook&amp;logoColor=blue" alt="Connect to Facebook" />
-  </a>
-</div>
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ED2939&height=200&section=header&text=Dave%20Alagban&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Dave Alagban" width="100%" />
+</p>
 
-## About
+<p align="center">
+  <a href="https://github.com/Fuzz07"><img src="https://img.shields.io/badge/GitHub-Fuzz07-ED2939?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/davealagban"><img src="https://img.shields.io/badge/LinkedIn-Connect-ED2939?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:davealagban9tle@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ED2939?style=flat-square&logo=gmail&logoColor=white" alt="Email" /></a>
+  <img src="https://komarev.com/ghpvc/?username=Fuzz07&style=flat-square&color=ED2939&label=Profile+views" alt="Profile views" />
+</p>
+
+---
+
+### About
 
 I'm a full-stack developer focused on **Laravel, PHP, and Next.js**, building practical web applications from responsive interfaces and REST APIs to authentication, database-backed workflows, and admin tools. I also work with **Java, C, C++, Apache Cordova, and mobile app development**, and use **ESP32 microcontrollers** for embedded hardware and IoT prototyping.
 
-I enjoy turning real operational needs into clear, reliable software from student and community systems to service management, retail, and e-commerce. I'm **open to remote opportunities**.
+I enjoy turning real operational needs into clear, reliable software—from student and community systems to service management, retail, and e-commerce. I'm **open to remote opportunities**.
 
-## Tech Stack
+### 🛠️ Tech stack
 
-<p>
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Laravel" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&amp;logo=php&amp;logoColor=white" alt="PHP" />
-   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&amp;logo=nextdotjs&amp;logoColor=white" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Java-E76F00?style=for-the-badge&amp;logo=openjdk&amp;logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&amp;logo=c&amp;logoColor=222" alt="C" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&amp;logo=cplusplus&amp;logoColor=white" alt="C++" />
-  <img src="https://img.shields.io/badge/Apache%20Cordova-5A5A9A?style=for-the-badge&amp;logo=apachecordova&amp;logoColor=white" alt="Apache Cordova" />
-  <img src="https://img.shields.io/badge/Mobile%20App%20Development-1687C9?style=for-the-badge" alt="Mobile App Development" />
-  <img src="https://img.shields.io/badge/ESP32%20%26%20Embedded%20Hardware-E7352C?style=for-the-badge" alt="ESP32 and embedded hardware" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&amp;logo=javascript&amp;logoColor=222" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/Blade-F05340?style=for-the-badge&amp;logo=laravel&amp;logoColor=white" alt="Blade" />
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&amp;logo=mysql&amp;logoColor=white" alt="MySQL" />
-  <img src="https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&amp;logo=supabase&amp;logoColor=white" alt="Supabase" />
-  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&amp;logo=firebase&amp;logoColor=222" alt="Firebase" />
-  <img src="https://img.shields.io/badge/REST%20APIs-0EA5E9?style=for-the-badge" alt="REST APIs" />
+<p align="center">
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,js,java,c,cpp,mysql,supabase,firebase,git,github,vscode&theme=dark&perline=13" alt="Tech stack icons" />
+  </a>
 </p>
 
-## Featured Projects
+### Featured projects
 
-### Personal Builds
+#### Personal builds
 
 - [Supreme Student Council System](https://github.com/Fuzz07/System) — Laravel platform for student governance, budget transparency, elections, and announcements.
 - [BCTVI Service Management System](https://github.com/Fuzz07/cctn) — Laravel workflows for appointments, billing, services, and maintenance.
 - [LUMINOUS Jewelry Store](https://github.com/Fuzz07/LUMINOUS) — PHP storefront with product browsing, accounts, cart, checkout, and orders.
 
-### Live Websites
+#### Live websites
 
 - [Floramie's Gadgets](https://floramiesgadgets.com)
 - [AlumniTracer](https://alumnitracer.com)
 - [Mera's General Merchandise](https://meras-genmerchandise.com) — organization project contribution.
 
-## Organization Contributions
+#### Organization contributions
 
 I contributed to these organization repositories; I don't claim sole ownership of the projects.
 
@@ -66,18 +51,34 @@ I contributed to these organization repositories; I don't claim sole ownership o
 - [MicuSina Restaurant Platform](https://github.com/Or-gha-nih-sas-yhun/micusina)
 - [QueensCup POS & Reservations](https://github.com/Or-gha-nih-sas-yhun/queenscup)
 
-## GitHub
+### 📊 GitHub stats
 
-<div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Fuzz07&amp;show_icons=true&amp;hide_border=true&amp;theme=tokyonight" alt="GitHub contribution and repository stats" />
-</div>
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Fuzz07&theme=tokyonight&title_color=ED2939&icon_color=ED2939&chart_color=ED2939&text_color=E6EDF3" alt="Profile details" />
+</p>
 
-## Find Me
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Fuzz07&hide_border=true&theme=tokyonight&background=1A1B27&ring=ED2939&fire=ED2939&currStreakLabel=ED2939" alt="GitHub streak" />
+</p>
 
-- **Email:** [davealagban9tle@gmail.com](mailto:davealagban9tle@gmail.com)
-- **LinkedIn:** [linkedin.com/in/davealagban](https://linkedin.com/in/davealagban)
-- **Portfolio project:** [Fuzz07/dAlagban](https://github.com/Fuzz07/dAlagban)
+### 🐍 Contributions, eaten
 
-<div align="center">
-  <sub>Building useful products, one thoughtful feature at a time.</sub>
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Fuzz07/Fuzz07/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Fuzz07/Fuzz07/output/github-snake.svg" />
+  <img alt="Snake eating my contribution graph" src="https://raw.githubusercontent.com/Fuzz07/Fuzz07/output/github-snake.svg" />
+</picture>
+
+### 📫 Get in touch
+
+<p align="center">
+  <a href="https://github.com/Fuzz07"><img src="https://img.shields.io/badge/GitHub-Fuzz07-ED2939?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+  <a href="https://linkedin.com/in/davealagban"><img src="https://img.shields.io/badge/LinkedIn-Dave%20Alagban-ED2939?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:davealagban9tle@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-ED2939?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://facebook.com/Dave%20A.%20AL"><img src="https://img.shields.io/badge/Facebook-Dave%20A.%20AL-ED2939?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+</p>
+
+<!-- Footer -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=ED2939&height=120&section=footer" alt="" width="100%" />
+</p>
