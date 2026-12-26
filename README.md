@@ -61,9 +61,6 @@ I contributed to these organization repositories; I don't claim sole ownership o
   <img src="https://streak-stats.demolab.com?user=Fuzz07&hide_border=true&theme=tokyonight&background=1A1B27&ring=ED2939&fire=ED2939&currStreakLabel=ED2939" alt="GitHub streak" />
 </p>
 
-<p align="center">
-  <img src="https://ghchart.rshah.org/ED2939/Fuzz07&width=100%" alt="Fuzz07's yearly GitHub contribution chart" />
-</p>
 
 ### 🐍 Contributions, eaten
 
