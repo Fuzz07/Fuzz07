@@ -62,7 +62,7 @@ I contributed to these organization repositories; I don't claim sole ownership o
 </p>
 
 <p align="center">
-  <img src="https://ghchart.rshah.org/ED2939/Fuzz07" alt="Fuzz07's yearly GitHub contribution chart" />
+  <img src="https://ghchart.rshah.org/ED2939/Fuzz07&width=100%" alt="Fuzz07's yearly GitHub contribution chart" />
 </p>
 
 ### 🐍 Contributions, eaten
