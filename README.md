@@ -22,7 +22,7 @@ I enjoy turning real operational needs into clear, reliable software—from stud
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=laravel,php,nextjs,js,java,c,cpp,mysql,supabase,firebase,git,github,vscode&theme=dark&perline=13" alt="Tech stack icons" />
+    <img src="https://skillicons.dev/icons?i=laravel,php,python,nextjs,js,java,c,cpp,mysql,supabase,firebase,git,github,vscode&theme=dark&perline=13" alt="Tech stack icons" />
   </a>
 </p>
 
