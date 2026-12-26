@@ -1,6 +1,6 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=ED2939&height=200&section=header&text=Dave%20Alagban&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Dave Alagban" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=blue&height=200&section=header&text=Dave%20Alagban&fontSize=56&fontColor=ffffff&fontAlignY=36&desc=Full-Stack%20Web%20Developer&descAlignY=58&descSize=18&animation=fadeIn" alt="Dave Alagban" width="100%" />
 </p>
 
 <p align="center">
@@ -22,7 +22,7 @@ I enjoy turning real operational needs into clear, reliable software—from stud
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=laravel,php,python,nextjs,js,java,c,cpp,mysql,supabase,firebase,git,github,vscode&theme=dark&perline=13" alt="Tech stack icons" />
+    <img src="https://skillicons.dev/icons?i=laravel,php,python,nextjs,js,java,c,cpp,mysql,supabase,firebase,git,github,vercel,netlify,vscode&theme=dark&perline=13" alt="Tech stack icons" />
   </a>
 </p>
 
